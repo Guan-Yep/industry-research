@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Matplotlib
+.matplotlib/
+
+# 测试输出目录（含测试生成的图表、报告、数据文件，共 6.7MB）
+test_output/
+
+# 内部评估文档
+TRACE_evaluation.md
+
+# 生成的报告文件
+*.docx
+*.pdf
+
+# 操作系统
+.DS_Store
+Thumbs.db
